@@ -45,7 +45,7 @@ iOS 7.0 以上
 ***
 
 ##### お問い合わせ
-[お問い合わせフォーム](https://www.polymorphicads.jp/contact.html)
+<a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
 <pre>
 お問い合わせフォームよりご連絡ください。
  ※お問い合わせ時には、メディア登録名、ユニットid、SDK バージョン番号を情報として頂ければ幸いです。
@@ -54,10 +54,11 @@ iOS 7.0 以上
 ****
 
 ##### プライバシーポリシーについて
-[プライバシーポリシー](http://www.fullspeed.co.jp/privacy/)
+<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">プライバシーポリシー</a>
 
 ##### オプトアウトについて
-[オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
+<a href="https://www.polymorphicads.jp/privacy.html" target="_blank">オプトアウトページ</a>
+
 
 
 
