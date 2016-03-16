@@ -1,4 +1,6 @@
-Welcome to the polymorphic-ad wiki!
+### Welcome to the PolymorphicAds
 
+***
 
-in preparation
+* Japanese is here
+* English is here
