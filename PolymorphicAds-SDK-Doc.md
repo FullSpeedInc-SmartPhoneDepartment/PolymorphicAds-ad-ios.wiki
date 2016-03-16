@@ -28,7 +28,7 @@ iOS 7.0 以上
 * CocoaPodsからSDKを追加する (準備中.)
 
 ***
-* フレームワーク利用時の共通設定
+* [フレームワーク利用時の共通設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)
 * [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 * インフィード広告
 * インタースティシャル広告
