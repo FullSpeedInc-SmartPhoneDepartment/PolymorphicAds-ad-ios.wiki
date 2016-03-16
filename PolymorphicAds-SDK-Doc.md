@@ -57,7 +57,7 @@ iOS 7.0 以上
 [プライバシーポリシー](http://www.fullspeed.co.jp/privacy/)
 
 ##### オプトアウトについて
-[オプトアウトページ](https://www.polymorphicads.jp/privacy.html)[linkref]
+[オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
 
 
 
