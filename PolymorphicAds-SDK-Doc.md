@@ -46,12 +46,12 @@ iOS 7.0 以上
 
 * プライバシーポリシーに関して
 <pre>
-http://www.fullspeed.co.jp/privacy/
+[プライバシーポリシー](http://www.fullspeed.co.jp/privacy/)
 </pre>
 
 * オプトアウトに関して
 <pre>
-https://www.polymorphicads.jp/privacy.html
+[オプトアウトページ](https://www.polymorphicads.jp/privacy.html)
 </pre>
 
 * お問い合わせ
