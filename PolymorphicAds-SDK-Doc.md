@@ -29,7 +29,7 @@ iOS 7.0 以上
 
 ***
 * フレームワーク利用時の共通設定
-* バナー広告
+* [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
 * インフィード広告
 * インタースティシャル広告
 * スライドイン広告
