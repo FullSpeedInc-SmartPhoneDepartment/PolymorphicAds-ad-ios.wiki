@@ -35,7 +35,7 @@ iOS 7.0 以上
 
 #####動画広告
 * 拡大可能動画広告
-* 動画リワード(完全視聴型動画広告)
+* [動画リワード(完全視聴型動画広告)](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89)
 
 **静止画広告**
 * [バナー広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%90%E3%83%8A%E3%83%BC%E5%BA%83%E5%91%8A)
