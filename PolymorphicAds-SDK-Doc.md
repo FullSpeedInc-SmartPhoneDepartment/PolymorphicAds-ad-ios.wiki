@@ -44,7 +44,7 @@ iOS 7.0 以上
 * [ポップアップ広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E5%BA%83%E5%91%8A)
 
 **ネイディブ広告**
-* カルーセル広告
+* [カルーセル広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%82%AB%E3%83%AB%E3%83%BC%E3%82%BB%E3%83%AB%E5%BA%83%E5%91%8A)
 * インフィード広告
 
 ***
