@@ -49,9 +49,6 @@ iOS 7.0 以上
 
 ***
 
-* Archiveに関して
-
-***
 
 ##### お問い合わせ
 <a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
