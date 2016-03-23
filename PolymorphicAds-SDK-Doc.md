@@ -24,7 +24,7 @@ iOS 7.0 以上
 
 ##### PolymorphicAds SDKの組み込み
 
-* [手動でSDKを追加する](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
+* [手動でSDKを追加する(作成中）](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 * CocoaPodsからSDKを追加する (準備中.)
 
 ***
