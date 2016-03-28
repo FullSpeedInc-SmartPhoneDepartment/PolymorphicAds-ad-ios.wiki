@@ -13,7 +13,7 @@ Please set test mode on development phase.
 **Too many requests considered as fraudulent from app on development, app or ad unit will be rejected from service.**
 
 
-How To Set Test Mode
+Set test mode
 
 Don't forget to set test mode off right before apply your app!
 
