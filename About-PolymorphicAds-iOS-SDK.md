@@ -21,7 +21,7 @@ You can get SDK from "SDK download" page on management tool.
 
 ***
 
-##### SDK Integration
+##### SDK Implementation
 
 * Add SDK To Your Project Manually 
 * Download From CocoaPods 
