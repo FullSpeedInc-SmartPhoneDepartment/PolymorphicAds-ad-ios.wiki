@@ -23,13 +23,13 @@ You can get SDK from "SDK download" page on management tool.
 
 ##### SDK Implementation
 
-* Add SDK To Your Project Manually 
-* Download From CocoaPods 
+* Add SDK to your project manually 
+* Add by CocoaPods 
 
 ***
 
 **Common Settings**
-* Common Settings To Use Framework 
+* Common Settings to use Framework 
 
 
 #####Movie Ads
