@@ -38,7 +38,7 @@ You can get SDK from "SDK download" page on management tool.
 
 **Image Ads**
 * Banner Ads
-* Interstitial Ads
+* [Interstitial Ads] (https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/Interstitial-Ads)
 * Slide In Ads
 * Text Popup Ads
 
