@@ -6,6 +6,15 @@ iOS 7.0 以上
 それ以外のバージョンに関しては動作保証対象外となります。
 </pre>
 
+##### 前提
+XCODEプロジェクトに以下のFrameworkを追加する必要があります。
+<pre>
+ CoreLocation.framework
+ AdSupport.framework
+ CoreTelephony.framework
+ SystemConfiguration.framework
+</pre>
+
 ##### 事前準備
 <pre>
 ●広告枠の設定
