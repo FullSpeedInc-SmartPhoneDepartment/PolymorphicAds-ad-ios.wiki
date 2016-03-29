@@ -6,6 +6,14 @@ iOS 7.0 or later
 Other versions are not supported.
 </pre>
 
+##### Dependencies
+<pre>
+ CoreLocation.framework
+ AdSupport.framework
+ CoreTelephony.framework
+ SystemConfiguration.framework
+</pre>
+
 ##### Preparation
 <pre>
 ●Ad Unit Configuration
