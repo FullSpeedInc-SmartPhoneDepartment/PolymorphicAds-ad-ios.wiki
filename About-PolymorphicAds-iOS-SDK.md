@@ -19,7 +19,7 @@ Other versions are not supported.
 ●Ad Unit Configuration
 Get an "AdUnitId" from management tool by creating media and ad unit setting.
 (https://www.polymorphicads.jp/media/login)
-  *Registering media account will take a few days to review your information.
+  *To activate your media account take a few days to review your information.
 </pre>
 <pre>
 ●Download SDK
