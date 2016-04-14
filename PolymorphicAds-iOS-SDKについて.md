@@ -34,7 +34,7 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
 ##### PolymorphicAds SDKの組み込み
 
 * [手動でSDKを追加する(作成中）](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%89%8B%E5%8B%95%E3%81%A7SDK%E3%82%92%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
-* CocoaPodsからSDKを追加する (準備中.)
+* [CocoaPodsからSDKを追加する](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/cocoaPods%E3%82%92%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%A6%E8%BF%BD%E5%8A%A0%E3%81%99%E3%82%8B)
 
 ***
 
