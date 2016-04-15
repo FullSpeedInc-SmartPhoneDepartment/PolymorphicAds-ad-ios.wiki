@@ -75,6 +75,7 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
 ##### オプトアウトについて
 <a href="https://www.polymorphicads.jp/privacy.html" target="_blank">オプトアウトページ</a>
 
+****
 
-
+[効果計測用SDKはこちら](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-Analytics-iOS)
 
