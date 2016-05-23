@@ -15,6 +15,8 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
  SystemConfiguration.framework
 </pre>
 
+※CoreLocation使用のため、iOS8.0以降ではinfo.plistにNSLocationWhenInUseUsageDescriptionの定義がないと広告が正常に表示されませんでしたが、SDKバージョン1.1.2(6)以降ではNSLocationWhenInUseUsageDescriptionがなくても表示されるようになりました。
+
 ##### 事前準備
 <pre>
 ●広告枠の設定
