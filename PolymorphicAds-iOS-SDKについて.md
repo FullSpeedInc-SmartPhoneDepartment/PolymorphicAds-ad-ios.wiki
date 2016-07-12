@@ -74,6 +74,8 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
 
 *[レクタングル動画広告(SDKバージョン2.0.0以降)](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B0%E3%83%AB%E5%8B%95%E7%94%BB%E3%83%A1%E3%83%87%E3%82%A3%E3%82%A8%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3)
 
+****
+
 ##### お問い合わせ
 <a href="https://www.polymorphicads.jp/contact.html" target="_blank">お問い合わせフォーム</a>
 <pre>
