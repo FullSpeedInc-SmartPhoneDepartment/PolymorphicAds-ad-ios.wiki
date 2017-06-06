@@ -66,7 +66,7 @@ You can get SDK from "SDK download" page on management tool.
 ****
 
 ##### Privacy Policy
-<a href="http://www.fullspeed.co.jp/privacy/" target="_blank">Privacy Policy</a>
+<a href="https://www.calmbold.co.jp/outline.html" target="_blank">Privacy Policy</a>
 
 ##### Opt Out
 <a href="https://www.polymorphicads.jp/privacy.html" target="_blank">Opt Out</a>
