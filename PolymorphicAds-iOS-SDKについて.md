@@ -48,7 +48,7 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
 * [フレームワーク利用時の共通設定](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF%E5%88%A9%E7%94%A8%E6%99%82%E3%81%AE%E5%85%B1%E9%80%9A%E8%A8%AD%E5%AE%9A)  
 
 
-#####動画広告
+##### 動画広告
 * [拡大可能動画広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E6%8B%A1%E5%A4%A7%E5%8F%AF%E8%83%BD%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A)
 * [動画リワード(完全視聴型動画広告)](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E5%8B%95%E7%94%BB%E3%83%AA%E3%83%AF%E3%83%BC%E3%83%89)
 * [レクタングル動画広告](https://github.com/FullSpeedInc-SmartPhoneDepartment/PolymorphicAds-ad-ios/wiki/%E3%83%AC%E3%82%AF%E3%82%BF%E3%83%B3%E3%82%B0%E3%83%AB%E5%8B%95%E7%94%BB%E5%BA%83%E5%91%8A)
@@ -68,7 +68,7 @@ XCODEプロジェクトに以下のFrameworkを追加する必要があります
 
 ***
 
-#####広告のメディエーション
+##### 広告のメディエーション
 
 以下のフォーマットでは、他社アドネットワークとのメディエーションが可能です。
 メディエーションの詳細については以下のドキュメントをご確認ください。
